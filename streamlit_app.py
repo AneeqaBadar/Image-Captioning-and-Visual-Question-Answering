@@ -5,9 +5,8 @@ from PIL import Image
 from transformers import pipeline
 
 # Set these to the best models from your notebook.
-# If the app runs out of memory on the free host, use a lighter captioner,
-# e.g. "microsoft/git-base-coco".
-CAPTION_MODEL = "Salesforce/blip-image-captioning-base"
+# GIT-base-coco had the best CIDEr in the notebook and is also lighter on memory.
+CAPTION_MODEL = "microsoft/git-base-coco"
 VQA_MODEL = "dandelin/vilt-b32-finetuned-vqa"
 
 st.set_page_config(page_title="Image Captioning + VQA", page_icon="🖼️")
